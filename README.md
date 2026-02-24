@@ -1,11 +1,6 @@
 # TabRoent
 
 コード譜を入力すると、指定BPMで「1コード = 1ストローク」再生できる **Windows向け GUI アプリ**です。  
-Python版（`TabRoent_v1_0_0.py`）に加えて、**Windows用 `.exe`** として GitHub で配布する想定で作っています。
-
-- X: https://x.com/VioWaveRoentgen  
-- YouTube: https://www.youtube.com/channel/UCTL56kZGMFKH7lkXI3ehLdA?sub_confirmation=1
-
 ---
 
 ## 主な機能
@@ -45,6 +40,10 @@ Python版（`TabRoent_v1_0_0.py`）に加えて、**Windows用 `.exe`** とし�
 pip install numpy
 python TabRoent_v1_0_0.py
 ```
+
+## インストール（exe版）
+
+TabRoent_v1_0_0.exe をクリックして実行
 
 ---
 
