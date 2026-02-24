@@ -34,12 +34,14 @@
 
 ---
 
-## インストール（Python版）
+## 初期設定と実行（Python版）
 
 ```bash
 pip install numpy
 python TabRoent_v1_0_0.py
 ```
+もしくは
+TabRoent_v1_0_0.py をクリックして実行でも開ける場合があり
 
 ## インストール（exe版）
 
